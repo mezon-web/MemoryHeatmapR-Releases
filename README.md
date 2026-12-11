@@ -1,24 +1,34 @@
 # MemoryHeatmapR
 
+開発・発行　Mezon-R　© 2026 Mezon-R
+
 Windows のアプリ別メモリ使用量を、株価マップ風のヒートマップで表示するツールです。
 四角の面積が専用 RAM 使用量、背景色は約10秒前からの実測増減を示します。
 
 ## ダウンロード
 
-**v1.3.2 / Windows 11 x64**
+**v1.3.3 / Windows 11 x64**
 
-- **[最新版をダウンロード（v1.3.2・Windows x64・ZIP）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.2/MemoryHeatmapR-v1.3.2.zip)**
-- [ZIP の SHA-256](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.2/MemoryHeatmapR-v1.3.2.zip.sha256.txt)
-- [画像付きの使い方をダウンロード（単一 HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.2/MemoryHeatmapR-v1.3.2-manual.html)
-- [更新内容](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/tag/v1.3.2) · [過去バージョン](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases)
+- **[最新版をダウンロード（v1.3.3・Windows x64・ZIP）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.3/MemoryHeatmapR-v1.3.3.zip)**
+- [ZIP の SHA-256](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.3/MemoryHeatmapR-v1.3.3.zip.sha256.txt)
+- [画像付きの使い方をダウンロード（単一 HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.3/MemoryHeatmapR-v1.3.3-manual.html)
+- [更新内容](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/tag/v1.3.3) · [過去バージョン](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases)
 
 **.NET 10 Desktop Runtime（Windows x64）が必要です。実行環境は同梱していません。**
 未導入の場合は [Microsoft の .NET 10 配布ページ](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)から「.NET Desktop Runtime」の Windows x64 を導入してください。
 
-ZIP を展開し、`MemoryHeatmapR-v1.3.2` フォルダ内の `MemoryHeatmapR.exe` をダブルクリックすると起動します。インストール・管理者権限は不要です。
+ZIP を展開し、`MemoryHeatmapR-v1.3.3` フォルダ内の `MemoryHeatmapR.exe` をダブルクリックすると起動します。インストール・管理者権限は不要です。
 EXE は単独で移動できます。Windows 11 22H2 の 2023 年 9 月更新以降が対象です。
 
 ![MemoryHeatmapR の画面例（架空データ）](images/overview.png)
+
+## ヘルプを開く
+
+F1 キーを押すと、監視を続けたまま使い方を確認できます。ヘルプ下部の「詳しい使い方を開く」から、アプリと同じフォルダーにある画像付きの説明書を開けます。説明書がなくてもアプリ内のヘルプは読めます。
+
+タイトルバーの「ヘルプ」から「このアプリについて」を選ぶと、起動中のバージョンを確認できます。
+
+![MemoryHeatmapR の使い方を表示した画面](images/help.png)
 
 ## できること
 
@@ -62,13 +72,15 @@ ZIP 内の `使い方.html` をブラウザーで開くと、画像付きでオ�
 PowerShell で ZIP の SHA-256 を計算し、配布している `.sha256.txt` の値と照合できます。
 
 ```powershell
-Get-FileHash .\MemoryHeatmapR-v1.3.2.zip -Algorithm SHA256
+Get-FileHash .\MemoryHeatmapR-v1.3.3.zip -Algorithm SHA256
 ```
 
 ZIP の内容は `MemoryHeatmapR.exe` と `使い方.html` です。
 GitHub が自動表示する **Source code (zip / tar.gz)** は、この案内リポジトリの文書です。アプリを利用する場合は上記の名前付き ZIP をダウンロードしてください。
 
 ## 更新履歴
+
+- [v1.3.3 — ヘルプとアプリ情報](release-notes/v1.3.3.md)
 
 - [v1.3.2 — 管理者で再起動](release-notes/v1.3.2.md)
 
