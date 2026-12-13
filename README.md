@@ -12,7 +12,7 @@ Windows のアプリ別メモリ使用量を、株価マップ風のヒートマ
 - **[最新版をダウンロード（v1.3.4・Windows x64・ZIP）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.4/MemoryHeatmapR-v1.3.4.zip)**
 - [ZIP の SHA-256](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.4/MemoryHeatmapR-v1.3.4.zip.sha256.txt)
 - [画像付きの使い方をダウンロード（単一 HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.4/MemoryHeatmapR-v1.3.4-manual.html)
-- [更新内容](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/tag/v1.3.4) · [過去バージョン](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases)
+- [更新内容](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/tag/v1.3.4) · [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases)
 
 **.NET 10 Desktop Runtime（Windows x64）が必要です。実行環境は同梱していません。**
 未導入の場合は [Microsoft の .NET 10 配布ページ](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)から「.NET Desktop Runtime」の Windows x64 を導入してください。
@@ -83,43 +83,5 @@ Get-FileHash .\MemoryHeatmapR-v1.3.4.zip -Algorithm SHA256
 
 ZIP の内容は `MemoryHeatmapR.exe` と `使い方.html` です。
 GitHub が自動表示する **Source code (zip / tar.gz)** は、この案内リポジトリの文書です。アプリを利用する場合は上記の名前付き ZIP をダウンロードしてください。
-
-## 更新履歴
-
-- [v1.3.4 — 設定の保存先を変更](release-notes/v1.3.4.md)
-- [v1.3.3 — ヘルプとアプリ情報](release-notes/v1.3.3.md)
-
-- [v1.3.2 — 管理者で再起動](release-notes/v1.3.2.md)
-
-- [v1.3.1 — 配色の復元と最大化の修正](release-notes/v1.3.1.md)
-
-- [v1.3.0 — 操作・表示の改善](release-notes/v1.3.0.md)
-
-- [v1.2.8](release-notes/v1.2.8.md)
-
-- [v1.2.7](release-notes/v1.2.7.md)
-
-- [v1.2.6 — タイトルバーとアプリヘッダーを統合](release-notes/v1.2.6.md)
-
-- [v1.2.5 — チェックボックスの中央揃えと余白を調整](release-notes/v1.2.5.md)
-
-- [v1.2.4 — 空き領域のチェックボックスを検索の左へ移動](release-notes/v1.2.4.md)
-
-- [v1.2.3 — 更新処理の軽量化](release-notes/v1.2.3.md)
-
-- [v1.2.2 — タイトルバーの表記を変更](release-notes/v1.2.2.md)
-
-- [v1.2.1 — 空き領域だけを追加し、アプリ表示と配置を調整](release-notes/v1.2.1.md)
-
-- [v1.2.0 — メモリ全体と空き領域の表示](release-notes/v1.2.0.md)
-
-- [v1.1.2 — 確認画面のボタン名を簡潔に](release-notes/v1.1.2.md)
-
-- [v1.1.1 — 右クリックメニューの区切り線を修正](release-notes/v1.1.1.md)
-
-- [v1.1.0 — 右クリックからの手動整理・タスク終了](release-notes/v1.1.0.md)
-
-- [v1.0.1 — メモリ使用と更新負荷の軽減](release-notes/v1.0.1.md)
-- [v1.0.0 — 初回プレビュー版](release-notes/v1.0.0.md)
 
 <!-- 配布案内の更新手順: 実行用Assetは版番号付きのため、次回リリース公開時にREADMEの版番号・直リンク・展開先名を新しいAssetに合わせて更新する。更新内容・過去バージョンへのリンクを残し、匿名のHEADリクエスト等で直リンクの到達先を確認する。GitHub Actionsは使用しない。 -->
