@@ -89,4 +89,8 @@ GitHub が自動表示する **Source code (zip / tar.gz)** は、この案内�
 
 開発・発行　Mezon-R　｜　© 2026 Mezon-R
 
+---
+
+**[Mezon-R 総合カタログ](https://github.com/mezon-web)**　ほかのゲームやWindowsアプリを画像付きで紹介しています。
+
 <!-- 配布案内の更新手順: 実行用Assetは版番号付きのため、次回リリース公開時にREADMEの版番号・直リンク・展開先名を新しいAssetに合わせて更新する。更新内容・過去バージョンへのリンクを残し、匿名のHEADリクエスト等で直リンクの到達先を確認する。GitHub Actionsは使用しない。 -->
