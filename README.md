@@ -1,11 +1,11 @@
-# MemoryHeatmapR
+# MemoryHeatmapR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=TWVtb3J5SGVhdG1hcFI)</sup></sub>
 
 Windows のアプリ別メモリ使用量を、株価マップ風のヒートマップで表示するツールです。
 四角の面積が専用 RAM 使用量、背景色は約10秒前からの実測増減を示します。
 
 **[本体をダウンロード](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.4/MemoryHeatmapR-v1.3.4.zip)**　｜　v1.3.4・Windows 11 x64・ZIP・約516 KB
 
-[図解マニュアル（HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.4/MemoryHeatmapR-v1.3.4-manual.html)　｜　[更新内容](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/tag/v1.3.4)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.4/MemoryHeatmapR-v1.3.4.zip.sha256.txt)
+<sup>[図解マニュアル（HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.4/MemoryHeatmapR-v1.3.4-manual.html)　｜　[更新内容](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/tag/v1.3.4)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.4/MemoryHeatmapR-v1.3.4.zip.sha256.txt)</sup>
 
 Windows 11 22H2の2023年9月更新以降と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。管理者権限なしで起動できます。
 
