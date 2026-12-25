@@ -1,11 +1,11 @@
 # MemoryHeatmapR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=TWVtb3J5SGVhdG1hcFI)</sup></sub>
 
 Windows のアプリ別メモリ使用量を、株価マップ風のヒートマップで表示するツールです。
-四角の面積が専用 RAM 使用量、背景色は約10秒前からの実測増減を示します。
+四角の面積は専用 RAM の使用量を、背景色は通常約10秒前からの増減を示します。
 
-**[本体をダウンロード](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.5/MemoryHeatmapR-v1.3.5.zip)**　｜　v1.3.5・Windows 11 x64・ZIP・約522 KB
+**[本体をダウンロード](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.6/MemoryHeatmapR-v1.3.6.zip)**　｜　v1.3.6・Windows 11 x64・ZIP・約613 KB
 
-<sup>[図解マニュアル（HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.5/MemoryHeatmapR-v1.3.5-manual.html)　｜　[更新内容](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/tag/v1.3.5)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.5/MemoryHeatmapR-v1.3.5.zip.sha256.txt)</sup>
+<sup>[図解マニュアル（HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.6/MemoryHeatmapR-v1.3.6-manual.html)　｜　[更新内容](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/tag/v1.3.6)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.6/MemoryHeatmapR-v1.3.6.zip.sha256.txt)</sup>
 
 Windows 11 22H2の2023年9月更新以降と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。管理者権限なしで起動できます。
 
@@ -13,7 +13,7 @@ Windows 11 22H2の2023年9月更新以降と [.NET 10 Desktop Runtime x64](https
 
 ## 起動方法
 
-ZIPをすべて書き込み可能な場所に展開し、`MemoryHeatmapR-v1.3.5` 内の `MemoryHeatmapR.exe` を起動してください。インストールは不要です。
+ZIPをすべて書き込み可能な場所に展開し、`MemoryHeatmapR-v1.3.6` 内の `MemoryHeatmapR.exe` を起動してください。インストールは不要です。
 
 ## ヘルプを開く
 
@@ -25,26 +25,36 @@ F1 キーを押すと、監視を続けたまま使い方を確認できます�
 
 ## できること
 
-- 同じ実行ファイルのフルパスでプロセスを合算し、専用 RAM 使用量の面積比で表示。
-- 約 10 秒前との差を実測値で表示。更新間隔は0.5・1・2・5・10秒から選択。
-- 背景色は最新の実測増減を反映。
+- 実行ファイルのフルパスが同じプロセスをまとめて表示。同名のアプリにはフォルダー名か PID を添えます。
+- 増減の比較に使った秒数を見出しに表示。更新間隔は0.5・1・2・5・10秒から選択。
 - アプリ一覧はアプリ名・専用 RAM・増減の見出しから昇順／降順にソート。
 - アプリ名、PID、パスで検索。選択したアプリが検索結果から外れると、詳細と操作対象を解除。
-- PID 別の専用 RAM・増減は、値が変わっても指定した順に並びます。行が移動しても同じプロセスを選択し続けます。
+- PID 別の専用 RAM・増減は、値が変わっても指定した順に並びます。行が移動しても選択は同じプロセスに残ります。数値を取得できない行は昇順・降順とも末尾に並びます。
 - 一時停止／再開、小さい四角のツールチップ、キーボード操作。
 - PC 全体の使用量、利用可能量、使用率を表示。
 - 通常起動時は「ヒートマップ」のすぐ右に「管理者で再起動」を表示。Windows の確認画面で許可すると、一部のプロセスのメモリ使用量を取得できます。
 - 「空き領域を表示」で左端に現在の利用可能 (空き) を追加。右側のアプリ表示と検索は従来どおり。
 - 上部のタイトルバーにアプリアイコン、計測状態、ウィンドウ操作ボタンをまとめて表示。最大化はウィンドウがあるモニターの作業領域に収まります。
 
-日本語 UI、オフライン動作。四角・アプリ行・PID 行をダブルクリックすると整理の確認画面を開きます。右クリックから対象を確認して、メモリ整理・タスク終了・ファイルの場所を開く操作ができます。自動整理・自動常駐は行いません。
+日本語 UI、オフライン動作。四角・アプリ行・PID 行をダブルクリックすると整理の確認画面が開きます。途中で別の対象に入れ替わった場合は開きません。右クリックから対象を確認して、メモリ整理・タスク終了・ファイルの場所を開く操作ができます。自動整理・自動常駐は行いません。
+
+## PID を検索する
+
+検索欄に PID を入力し、該当するアプリを選びます。プロセス内訳で番号が完全に一致した行にはオレンジ色の下線が付き、別の PID の選択は解除されます。下線は検索結果の目印です。操作するときは対象の行を選び、確認画面で番号とパスを確かめてください。
+
+<details>
+<summary>PID 403 を検索した例を表示</summary>
+
+![プロセス内訳で PID 403 に下線が付いた画面例（架空データ）](images/pid-search.png)
+
+</details>
 
 ## 表示の読み方
 
-赤は増加、緑は減少、暗色は変化が小さい状態または計測中です。背景色は約10秒前からの実測増減をそのまま反映し、1 MiB未満は暗色です。使用量・増減の数値、四角の面積、ソートも実測値を使います。
+赤は増加、緑は減少、暗色は変化が小さい状態または計測中です。比較時間は通常約10秒です。計測が遅れた場合は「約20秒差」など、実際の間隔に合わせて表示します。1 MiB 未満の変化は暗色で、ゼロ以外の小さな値は KiB または B で表示します。使用量・増減の数値、四角の面積、ソートも実測値を使います。
 起動・再開・更新間隔変更後は約 10 秒分の履歴を集めます。マップの初回配置は使用量順で、その後は既存アプリの配置順を維持します。一覧のソートでマップの配置順は変わりません。
 
-上部の「専用 RAM」は表示中のアプリの合計です。「*」は一部だけ取得できた合計、「取得不可」は1件も測れなかった状態、「—」は検索結果がない状態です。
+上部の「専用 RAM」は表示中のアプリの合計です。「*」は一部だけ取得できた合計、「取得不可」は1件も測れなかった状態、「—」は検索結果がない状態です。比較する時点の片方でプロセスの所属を確認できないときは、そのアプリの増減比較を保留します。
 
 <details>
 <summary>空き領域とアプリの面積の計算方法</summary>
@@ -56,7 +66,7 @@ OS・共有メモリなどを含む PC 全体の使用量とは一致しませ�
 空きの幅は利用可能量 ÷ 総物理メモリ。右側は表示中アプリの専用 RAM 比で配置し、検索すると右側を検索結果で再計算します。
 アプリが 1 件だけなら右側をそのアプリが占め、検索結果なしでは右側は空白になります。空きの幅は検索に影響されません。
 アプリの面積は右側での相対比です。利用可能量には再利用できるスタンバイメモリも含みます。
-専用 RAM 合計と「約10秒差」の表示は、上部の PC 全体の使用量の下にあります。
+専用 RAM 合計と比較時間の表示は、上部の PC 全体の使用量の下にあります。
 初期設定は空き領域 OFF・更新2秒・専用 RAM 降順です。
 
 </details>
@@ -67,7 +77,7 @@ OS・共有メモリなどを含む PC 全体の使用量とは一致しませ�
 
 複数の PID を処理中に「中止」または Esc で残りを止めると、そのまま PID ごとの結果を確認できます。完了済みの操作は取り消せません。
 
-詳しい操作は [使い方（HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.5/MemoryHeatmapR-v1.3.5-manual.html) にまとめています。起動からアプリの確認までを3ステップで案内し、右クリック操作や困ったときの対処も読めます。
+詳しい操作は [使い方（HTML）](https://github.com/mezon-web/MemoryHeatmapR-Releases/releases/download/v1.3.6/MemoryHeatmapR-v1.3.6-manual.html) にまとめています。起動からアプリの確認までを3ステップで案内し、右クリック操作や困ったときの対処も読めます。
 ZIP 内の `使い方.html` をブラウザーで開くと、画像付きでオフライン閲覧できます。説明書だけをダウンロードする場合も同じ内容です。画像は架空データによる画面例です。
 
 ## 設定と更新
@@ -77,14 +87,16 @@ v1.3.4から、空き領域の表示・更新間隔・並べ替えの設定を�
 - **v1.3.3以前からの更新**　旧保存先のデータはそのまま残ります。自動移行は行わず、初期状態で起動します。
 - **v1.3.4以降からの更新**　アプリを終了し、`UserData` をフォルダーごと新しいEXEの隣にコピーしてください。
 
-設定の項目名や並べ替えの値が壊れている場合は、読み込めた設定を使って起動し、画面に案内を表示します。管理者で再起動する前に設定を保存できないときは、保存を再試行するか、保存せずに再起動するか、再起動をキャンセルするかを選べます。
+起動時に設定を一時的に読み込めなかった場合は、保存時に読み直して変更した項目を反映します。一部の値が壊れている場合は、読み込めた設定を使って起動し、画面に案内を表示します。
+
+管理者で再起動する前に設定を保存できないときは、保存を再試行するか、保存せずに再起動するか、再起動をキャンセルするかを選べます。
 
 ## ファイルの確認
 
 PowerShell で ZIP の SHA-256 を計算し、配布している `.sha256.txt` の値と照合できます。
 
 ```powershell
-Get-FileHash .\MemoryHeatmapR-v1.3.5.zip -Algorithm SHA256
+Get-FileHash .\MemoryHeatmapR-v1.3.6.zip -Algorithm SHA256
 ```
 
 ZIP の内容は `MemoryHeatmapR.exe` と `使い方.html` です。
