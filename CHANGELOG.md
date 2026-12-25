@@ -1,5 +1,6 @@
 # 変更履歴
 
+- [v1.3.5 — 検索時の操作対象とメモリ表示を修正](release-notes/v1.3.5.md)
 - [v1.3.4 — 設定の保存先を変更](release-notes/v1.3.4.md)
 - [v1.3.3 — ヘルプとアプリ情報](release-notes/v1.3.3.md)
 - [v1.3.2 — 管理者で再起動](release-notes/v1.3.2.md)
